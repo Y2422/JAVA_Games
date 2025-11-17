@@ -1,0 +1,124 @@
+*, *::after, *::before{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav h2{
+            font-family: "Nerko One", cursive;
+            font-size:20px;
+
+
+}
+nav{
+  background-color: #3A497B;
+  
+}
+.navbar-nav a{
+  font-family:"Comfortaa", cursive ;
+  font-size: 14px;
+  color: white;
+
+}
+body{
+        background-color: #272B30;
+
+
+}
+
+.topImage{
+    width: 100%;
+    height: 25%;
+    display: block;
+    object-fit: cover;
+    align-self: center;
+    transform: translateY(-30%);
+    
+   
+
+}
+#sectionOne{
+  font-family: "Nerko One", cursive;
+  font-size: 20px;
+  position:absolute;
+  top:45%;
+  left:0;
+  right:0;
+  
+
+  
+
+}
+
+.sectionTwo{
+    height: 100vh;
+    width:100%;
+    top:50px;
+    z-index: 99;
+    position: absolute;
+    background-color: #272B30;
+
+}
+
+.pageLoading{
+    position:fixed;
+    width: 100%;
+    height: 100%;
+    top:0;
+    left:0;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index:999;
+}
+
+.loader {
+        width: 150px;
+        height: 150px;
+        display: block;
+        border-radius: 50%;
+        position: relative;
+        animation: rotate 2s linear infinite;
+        z-index:999;
+      }
+      .loader::before , .loader::after {
+        content: "";
+        box-sizing: border-box;
+        position: absolute;
+        inset: 0px;
+        border-radius: 50%;
+        border: 5px solid #FFF;
+        animation: prixClipFix 2s linear infinite ;
+      }
+      .loader::after{
+        inset: 8px;
+        transform: rotate3d(90, 90, 0, 180deg );
+        border-color: #FF3D00;
+      }
+
+      @keyframes rotate {
+        0%   {transform: rotate(0deg)}
+        100%   {transform: rotate(360deg)}
+      }
+
+      @keyframes prixClipFix {
+          0%   {clip-path:polygon(50% 50%,0 0,0 0,0 0,0 0,0 0)}
+          50%  {clip-path:polygon(50% 50%,0 0,100% 0,100% 0,100% 0,100% 0)}
+          75%, 100%  {clip-path:polygon(50% 50%,0 0,100% 0,100% 100%,100% 100%,100% 100%)}
+      }
+
+
+      .card-img-top{
+        opacity:0.5 ;
+        height: 150px;
+        display: block;
+      }
+ .card-img-top:hover{
+        opacity: 1;
+      }
+      
+      .row .card:hover{
+        transform: scale(1.1);
+        opacity: 1;
+      }
